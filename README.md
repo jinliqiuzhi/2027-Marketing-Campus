@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的市场营销方向的校招岗位（含市场营销、品牌公关、推广投放与市场调研等岗位），共 141 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_marketing_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -62,6 +62,8 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 杰瑞智算科技公司 | 27届-市场营销专员-深圳(J14983) | 深圳 | 2026-12-19 | — | [投递](https://jinliqiuzhi.com/jobs/1217040.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
+| 中央广播电视总台 | 融媒体营销8人 | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216966.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | Renesas Electronics | 2027NCG, Product Marketing Specialist | 深圳 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216428.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | 南京世和基因 | 市场专员（非营销） | 南京 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213246.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | 白贝壳 | 2027校招-产品营销管培生（洗护） | 杭州 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213820.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
@@ -152,13 +154,12 @@
 | 厦门建发集团 | 会议活动执行(J14200) | 厦门 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166375.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | 河北天和咨询 | 市场经营岗 | 石家庄 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163245.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | 亚太建设科技信息研究院 | 会展策划/会展设计 | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1160874.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
-| 中青博联整合营销顾问 | 活动项目助理-2027校招-贵阳 | 贵阳 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161146.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
-| 四川即联科技服务 | 营销中心管培生 | 南昌 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158953.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 
 ## 公关
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 中央广播电视总台 | 宣传统筹4人 | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216982.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%85%AC%E5%85%B3) |
 | 郎酒 | 品宣专员岗 | 泸州 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214899.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%85%AC%E5%85%B3) |
 | 吉林建龙钢铁 | 宣传管理员 | 吉林 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214264.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%85%AC%E5%85%B3) |
 | 中电智慧综合能源 | 宣传岗 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211472.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%85%AC%E5%85%B3) |
@@ -175,7 +176,6 @@
 | 河南省视博电子 | 公共关系管培生 | 郑州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188713.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%85%AC%E5%85%B3) |
 | 曦诺未来 | 技术传播海外专员 | 杭州 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169698.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%85%AC%E5%85%B3) |
 | 海普瑞药业集团 | PR企业传播助理 | — | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169341.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%85%AC%E5%85%B3) |
-| 铜陵有色金属集团股份有限公司冬瓜山铜矿 | 干事(宣传) | 铜陵 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158943.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%85%AC%E5%85%B3) |
 
 ## 推广/投放
 
