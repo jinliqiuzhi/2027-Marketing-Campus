@@ -1,7 +1,251 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1220141,
+      "title": "【2026校招】会展客户专员-北京",
+      "company": "中青博联整合营销顾问股份有限公司",
+      "brand": "中青博联整合营销顾问",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/on5F32oTgPo3iUyrJ29amJa.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232560780795447655",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "会务/会展执行",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "会展",
+        "工商管理",
+        "市场营销",
+        "旅游管理"
+      ],
+      "graduation_requirement": "【2026校招】会展客户专员-北京\n本科应届毕业生，专业不限。",
+      "major_requirement": "本科应届毕业生，专业不限。会展、旅游管理、工商管理、市场营销、外语类相关专业优先（其它专业学生如对M.I.C.E行业有兴趣亦可）",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 7000,
+      "skills": [
+        "CET4级（含）以上",
+        "英文听、说、读、写、译能力",
+        "办公软件及设备",
+        "excel函数功能"
+      ],
+      "posted_at": "2026-12-22T08:43:39",
+      "first_seen_at": "2026-12-22T19:29:18.922309",
+      "last_seen_at": "2026-12-22T19:30:23.030170"
+    },
+    {
+      "id": 1219964,
+      "title": "【2026校招】会展客户专员-北京",
+      "company": "中青博联整合营销顾问股份有限公司",
+      "brand": "中青博联整合营销顾问",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/on5F32oTgPo3iUyrJ29amJa.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232560780795447655",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "会务/会展执行",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "会展",
+        "工商管理",
+        "市场营销",
+        "旅游管理"
+      ],
+      "graduation_requirement": "【2026校招】会展客户专员-北京\n本科应届毕业生，专业不限。",
+      "major_requirement": "本科应届毕业生，专业不限。会展、旅游管理、工商管理、市场营销、外语类相关专业优先（其它专业学生如对M.I.C.E行业有兴趣亦可）",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 7000,
+      "skills": [
+        "CET4级（含）以上",
+        "英文听、说、读、写、译能力",
+        "沟通和协调能力",
+        "发现问题的敏锐洞察力及问题处理应变能力",
+        "办公软件及设备",
+        "excel函数功能"
+      ],
+      "posted_at": "2026-12-22T08:43:39",
+      "first_seen_at": "2026-12-22T19:19:51.901227",
+      "last_seen_at": "2026-12-22T19:41:22.002436"
+    },
+    {
+      "id": 1221465,
+      "title": "项目申报专员（2027）(J12332)",
+      "company": "新和成",
+      "brand": "新和成",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1NHORR3nXhEFwZmW82hdIgS.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://xinhecheng1.zhiye.com/campus/detail?jobAdId=a8512d48-cfc3-424a-95d3-6719b18fba89",
+      "status": "open",
+      "cities": [
+        "绍兴"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "绍兴"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "市场/公关/广告",
+      "subcategory": "政府事务",
+      "category_l3": "项目申报专员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "工学",
+        "材料类",
+        "食品科学与工程类"
+      ],
+      "graduation_requirement": "项目申报专员（2027）(J12332)",
+      "major_requirement": "硕士及以上学历，化学化工类、材料、食品、生物等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "1年",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "CET-6",
+        "办公软件与 AI 辅助应用技能",
+        "基本商务礼仪与行政公务接待技能",
+        "文件处理与基础材料的编制技能"
+      ],
+      "posted_at": "2026-12-22T07:56:29",
+      "first_seen_at": "2026-12-22T22:30:23.973750",
+      "last_seen_at": "2026-12-22T22:31:32.342267"
+    },
+    {
+      "id": 1219650,
+      "title": "市场营销岗",
+      "company": "中材建设有限公司",
+      "brand": "中材建设",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3JbOYS2mlnyb3TOeakKfy77.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232553262807517319",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "市场营销策划",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "英语",
+        "机械类",
+        "电气类",
+        "自动化类"
+      ],
+      "graduation_requirement": "工作经验：应届毕业生，有市场营销相关工作经验的优先考虑。",
+      "major_requirement": "本科及以上学历，水泥工艺、机械类、电气/自动化类、英语等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "工作经验：应届毕业生，有市场营销相关工作经验的优先考虑。",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6500,
+      "salary_max": 10000,
+      "skills": [
+        "英语听说读写",
+        "阅读外文招标文件",
+        "Office",
+        "PPT",
+        "Excel 数据整理"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:05:47.555468",
+      "last_seen_at": "2026-12-22T20:06:44.319748"
+    },
     {
       "id": 1219212,
       "title": "眼健康科普专员",
@@ -49,14 +293,14 @@
       "skills": [],
       "posted_at": "2026-12-21T11:30:43",
       "first_seen_at": "2026-12-21T21:30:35.124056",
-      "last_seen_at": "2026-12-21T21:31:34.415403"
+      "last_seen_at": "2026-12-22T21:30:35.854408"
     },
     {
       "id": 1217603,
       "title": "市场营销部-市场拓展",
       "company": "中色矿用助剂化工（铁岭）有限公司",
       "brand": "中色矿用助剂化工",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44JPUu3LFGJ22gHJI61TmUBc.png",
       "company_tags": [
         "listed"
       ],
@@ -108,14 +352,14 @@
       ],
       "posted_at": "2026-12-21T08:00:00",
       "first_seen_at": "2026-12-21T19:19:40.928312",
-      "last_seen_at": "2026-12-21T20:20:49.843466"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1217498,
       "title": "市场营销部-市场拓展",
       "company": "中色矿用助剂化工（铁岭）有限公司",
       "brand": "中色矿用助剂化工",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44JPUu3LFGJ22gHJI61TmUBc.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=232413302221703314",
       "status": "open",
@@ -165,7 +409,7 @@
       ],
       "posted_at": "2026-12-21T08:00:00",
       "first_seen_at": "2026-12-21T19:15:04.915031",
-      "last_seen_at": "2026-12-21T20:27:30.987279"
+      "last_seen_at": "2026-12-22T19:15:07.170366"
     },
     {
       "id": 1217770,
@@ -220,7 +464,7 @@
       ],
       "posted_at": "2026-12-21T05:54:27",
       "first_seen_at": "2026-12-21T19:24:56.844609",
-      "last_seen_at": "2026-12-21T19:38:23.552566"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1217696,
@@ -275,14 +519,14 @@
       ],
       "posted_at": "2026-12-21T05:54:27",
       "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-21T19:43:30.152100"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1218783,
       "title": "市场推广专业师(J16845)",
       "company": "国轩高科",
       "brand": "国轩高科",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42SP0r2dnamb1XOZ9q1lFiHp.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/330ofI3ef7rw1cfxET1CXwGP.png",
       "company_tags": [
         "listed"
       ],
@@ -330,7 +574,7 @@
       ],
       "posted_at": "2026-12-21T02:08:18",
       "first_seen_at": "2026-12-21T20:52:22.211095",
-      "last_seen_at": "2026-12-21T20:53:37.430241"
+      "last_seen_at": "2026-12-22T21:06:23.410771"
     },
     {
       "id": 1218685,
@@ -382,18 +626,18 @@
       "skills": [],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-21T20:48:25.180501"
+      "last_seen_at": "2026-12-22T20:49:00.299088"
     },
     {
-      "id": 1217617,
-      "title": "商业策划（应届）",
+      "id": 1217618,
+      "title": "文创活动营销（应届）",
       "company": "中青旅博汇（北京）会展运营管理有限公司",
       "brand": "中青旅博汇会展运营管理",
       "company_logo_url": null,
       "company_tags": [
         "listed"
       ],
-      "url": "https://www.iguopin.com/job/detail?id=232268581033740434",
+      "url": "https://www.iguopin.com/job/detail?id=232268202573305854",
       "status": "open",
       "cities": [
         "深圳"
@@ -408,16 +652,21 @@
       "recruit_type": "campus",
       "category": "市场/公关/广告",
       "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
+      "category_l3": "活动策划执行",
       "education_min": "master",
       "years_min": null,
       "years_max": null,
       "industries": [
         "传媒/文娱"
       ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
+      "majors": [
+        "广告学",
+        "市场营销",
+        "文化产业管理",
+        "视觉传达设计"
+      ],
+      "graduation_requirement": "文创活动营销（应届）\n工作年限=应届生",
+      "major_requirement": "市场营销、广告学、文化产业管理、文旅管理、视觉传达、数字媒体设计等相关专业优先",
       "major_status": "unknown",
       "overseas_students": null,
       "experience_level": "fresh",
@@ -429,21 +678,32 @@
       "salary_min": null,
       "salary_max": null,
       "skills": [
-        "营销策划专业知识",
-        "线上线下营销玩法、渠道特性及行业规则",
-        "完整营销方案的撰写与落地",
-        "Office办公软件（Word、Excel、PPT）",
-        "数据分析能力",
-        "创意能力与创新思维",
-        "文字表达能力与逻辑思维能力"
+        "线上店铺运营实操经验",
+        "小程序商城",
+        "私域运营",
+        "短视频引流基础逻辑",
+        "依托销售数据调整运营策略",
+        "独立策划落地线下主题活动能力",
+        "活动方案、流程表、预算",
+        "现场统筹",
+        "风险预判",
+        "基础视觉审美",
+        "内容创作能力",
+        "活动文案、产品卖点",
+        "活动海报、配图、宣传排版",
+        "市场感知力",
+        "游客、研学客群消费习惯",
+        "Office 办公软件",
+        "文字表达能力",
+        "问题解决能力"
       ],
       "posted_at": "2026-12-19T16:00:00",
       "first_seen_at": "2026-12-21T19:19:40.928312",
-      "last_seen_at": "2026-12-21T19:55:38.358416"
+      "last_seen_at": "2026-12-22T21:07:59.030933"
     },
     {
       "id": 1217616,
-      "title": "品宣专员（应届）",
+      "title": "品牌宣传（应届）",
       "company": "中青旅博汇（北京）会展运营管理有限公司",
       "brand": "中青旅博汇会展运营管理",
       "company_logo_url": null,
@@ -472,7 +732,7 @@
       "category": "市场/公关/广告",
       "subcategory": "公关",
       "category_l3": "品牌公关",
-      "education_min": "bachelor",
+      "education_min": "master",
       "years_min": null,
       "years_max": null,
       "industries": [
@@ -486,8 +746,8 @@
         "艺术设计学",
         "视觉传达设计"
       ],
-      "graduation_requirement": "品宣专员（应届）",
-      "major_requirement": "专业要求：新闻学、新媒体、广告学、艺术学、艺术设计、视觉传达、营销策划、市场营销传播等相关专业优先。",
+      "graduation_requirement": "品牌宣传（应届）\n应届生",
+      "major_requirement": "专业要求：新闻学、新媒体、广告学、艺术学、艺术设计、视觉传达、营销策划、市场营销传播等相关专业优先",
       "major_status": "unknown",
       "overseas_students": null,
       "experience_level": "fresh",
@@ -499,14 +759,21 @@
       "salary_min": null,
       "salary_max": null,
       "skills": [
+        "策略思维",
+        "创意能力",
+        "文案撰写功底",
+        "视觉审美能力",
+        "文字表达能力",
         "微信公众号基础排版技巧",
         "文字撰写能力",
-        "文案撰写功底与视觉审美能力",
-        "基础新闻知识"
+        "基础新闻知识",
+        "热点捕捉能力与洞察力",
+        "问题解决能力",
+        "沟通协调能力"
       ],
       "posted_at": "2026-12-19T16:00:00",
       "first_seen_at": "2026-12-21T19:19:40.928312",
-      "last_seen_at": "2026-12-21T19:55:44.090107"
+      "last_seen_at": "2026-12-22T21:09:01.507988"
     },
     {
       "id": 1217040,
@@ -567,14 +834,14 @@
       ],
       "posted_at": "2026-12-19T01:40:23",
       "first_seen_at": "2026-12-19T21:34:48.910832",
-      "last_seen_at": "2026-12-21T21:46:41.973024"
+      "last_seen_at": "2026-12-22T21:40:33.591194"
     },
     {
       "id": 1216428,
       "title": "2027NCG, Product Marketing Specialist",
       "company": "Renesas Electronics",
       "brand": "Renesas Electronics",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3dRYjf1lga7B4jQHPp3KDb5L.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kugGR1i9rwM1YdDez1sLicE.png",
       "company_tags": [
         "foreign"
       ],
@@ -629,7 +896,7 @@
       ],
       "posted_at": "2026-12-18T01:06:45",
       "first_seen_at": "2026-12-18T21:04:25.731966",
-      "last_seen_at": "2026-12-21T20:41:00.110490"
+      "last_seen_at": "2026-12-22T20:56:41.711151"
     },
     {
       "id": 1213246,
@@ -689,14 +956,14 @@
       ],
       "posted_at": "2026-12-17T05:28:10",
       "first_seen_at": "2026-12-17T19:08:45.863396",
-      "last_seen_at": "2026-12-21T19:27:40.186490"
+      "last_seen_at": "2026-12-22T19:13:14.921522"
     },
     {
       "id": 1213820,
       "title": "2027校招-产品营销管培生（洗护）",
       "company": "白贝壳",
       "brand": "白贝壳",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/46OcKO2JRAry1QJOtF13DKP.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2EzdUw2FR1V2YlknI2h0Hez.png",
       "company_tags": [
         "unicorn"
       ],
@@ -748,7 +1015,7 @@
       ],
       "posted_at": "2026-12-17T05:25:22",
       "first_seen_at": "2026-12-17T19:26:26.430173",
-      "last_seen_at": "2026-12-21T19:27:12.019261"
+      "last_seen_at": "2026-12-22T19:55:07.756395"
     },
     {
       "id": 1214057,
@@ -809,7 +1076,7 @@
       ],
       "posted_at": "2026-12-17T05:16:12",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1214099,
@@ -869,7 +1136,7 @@
       ],
       "posted_at": "2026-12-17T05:05:19",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1213162,
@@ -920,14 +1187,14 @@
       ],
       "posted_at": "2026-12-17T03:12:05",
       "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-21T19:06:27.095278"
+      "last_seen_at": "2026-12-22T19:05:47.555468"
     },
     {
       "id": 1214899,
       "title": "品宣专员岗",
       "company": "郎酒",
       "brand": "郎酒",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/bX3ei34cBvO8vX0x3uV8X0.png",
       "company_tags": [],
       "url": "https://langjiu.zhiye.com/campus/detail?jobAdId=b9ba852e-47ff-4a30-8fc0-9de5d7aca845",
       "status": "open",
@@ -972,7 +1239,7 @@
       ],
       "posted_at": "2026-12-17T00:45:50",
       "first_seen_at": "2026-12-17T21:42:49.612905",
-      "last_seen_at": "2026-12-21T22:00:47.691524"
+      "last_seen_at": "2026-12-22T22:00:46.398282"
     },
     {
       "id": 1214264,
@@ -1028,14 +1295,14 @@
       ],
       "posted_at": "2026-12-17T00:00:00",
       "first_seen_at": "2026-12-17T20:01:16.241081",
-      "last_seen_at": "2026-12-21T19:59:51.881953"
+      "last_seen_at": "2026-12-22T19:54:35.161688"
     },
     {
       "id": 1214624,
       "title": "Assistant Marketing Officer (Live team) - Welcome Fresh Graduates",
       "company": "香港科技探索",
       "brand": "香港科技探索",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4e6r5m3ne1jVQLsf1460aLZ.png",
       "company_tags": [
         "listed"
       ],
@@ -1081,7 +1348,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T20:46:32.781768",
-      "last_seen_at": "2026-12-21T20:51:04.355085"
+      "last_seen_at": "2026-12-22T20:54:24.710370"
     },
     {
       "id": 1212423,
@@ -1140,7 +1407,7 @@
       ],
       "posted_at": "2026-12-16T09:34:29",
       "first_seen_at": "2026-12-16T20:51:19.233171",
-      "last_seen_at": "2026-12-21T21:01:39.716625"
+      "last_seen_at": "2026-12-22T21:11:45.064377"
     },
     {
       "id": 1212916,
@@ -1207,14 +1474,14 @@
       ],
       "posted_at": "2026-12-16T07:16:28",
       "first_seen_at": "2026-12-16T22:09:07.811308",
-      "last_seen_at": "2026-12-21T22:16:52.017010"
+      "last_seen_at": "2026-12-22T22:16:53.029826"
     },
     {
       "id": 1211500,
       "title": "【共创】品牌市场专员-擎天租子公司香港",
       "company": "擎天租",
       "brand": "擎天租",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/17C8253lTXHy25WqzNu2qOs.png",
       "company_tags": [
         "unicorn",
         "ai_startup"
@@ -1271,7 +1538,7 @@
       ],
       "posted_at": "2026-12-16T00:28:34.870000",
       "first_seen_at": "2026-12-16T19:25:27.986326",
-      "last_seen_at": "2026-12-21T19:27:37.538563"
+      "last_seen_at": "2026-12-22T19:25:34.146250"
     },
     {
       "id": 1211472,
@@ -1327,7 +1594,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1211429,
@@ -1380,7 +1647,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:21:29.408607",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1211378,
@@ -1430,7 +1697,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1210836,
@@ -1489,14 +1756,14 @@
       ],
       "posted_at": "2026-12-15T11:35:33",
       "first_seen_at": "2026-12-15T22:06:22.392867",
-      "last_seen_at": "2026-12-21T22:08:48.048969"
+      "last_seen_at": "2026-12-22T22:08:34.661720"
     },
     {
       "id": 1208552,
       "title": "伊利2027届校招-市场培训生（婴幼儿数字化北京）",
       "company": "伊利股份",
       "brand": "伊利",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oaTDL4wmGeA3ZbQYz1OxUR.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3V7JM74tVwx4KrpFo21n9cn.png",
       "company_tags": [
         "listed"
       ],
@@ -1550,7 +1817,7 @@
       ],
       "posted_at": "2026-12-15T10:41:32",
       "first_seen_at": "2026-12-15T19:01:17.898807",
-      "last_seen_at": "2026-12-21T19:01:06.843255"
+      "last_seen_at": "2026-12-22T19:01:09.453067"
     },
     {
       "id": 1210819,
@@ -1608,7 +1875,7 @@
       ],
       "posted_at": "2026-12-15T08:29:48",
       "first_seen_at": "2026-12-15T21:56:22.809625",
-      "last_seen_at": "2026-12-21T21:56:48.305229"
+      "last_seen_at": "2026-12-22T21:54:32.897652"
     },
     {
       "id": 1206982,
@@ -1666,7 +1933,7 @@
       ],
       "posted_at": "2026-12-14T10:56:18",
       "first_seen_at": "2026-12-14T19:36:53.260021",
-      "last_seen_at": "2026-12-21T19:40:49.355214"
+      "last_seen_at": "2026-12-22T20:09:05.511357"
     },
     {
       "id": 1206601,
@@ -1727,7 +1994,7 @@
       ],
       "posted_at": "2026-12-14T10:36:53",
       "first_seen_at": "2026-12-14T19:19:30.984749",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1208040,
@@ -1776,14 +2043,14 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1204617,
       "title": "BBU广阔市场-销售管培生-成都",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -1831,7 +2098,7 @@
       ],
       "posted_at": "2026-12-11T12:26:40",
       "first_seen_at": "2026-12-11T19:58:36.033231",
-      "last_seen_at": "2026-12-21T19:38:45.497856"
+      "last_seen_at": "2026-12-22T19:36:51.388269"
     },
     {
       "id": 1205866,
@@ -1891,14 +2158,14 @@
       ],
       "posted_at": "2026-12-11T08:15:54",
       "first_seen_at": "2026-12-12T06:06:23.785885",
-      "last_seen_at": "2026-12-21T22:10:22.860750"
+      "last_seen_at": "2026-12-22T22:08:56.398083"
     },
     {
       "id": 1205855,
       "title": "公共关系专员（27届校招）(J11005)",
       "company": "鹏新旭",
       "brand": "鹏新旭",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xvVsg10mOaF3urWlPozIpx.png",
       "company_tags": [],
       "url": "https://pensun.zhiye.com/campus/detail?jobAdId=b1e86d26-5fa2-4930-8039-21b8ed9d471e",
       "status": "open",
@@ -1953,7 +2220,7 @@
       ],
       "posted_at": "2026-12-11T06:10:37",
       "first_seen_at": "2026-12-12T05:15:57.214631",
-      "last_seen_at": "2026-12-21T22:11:17.842304"
+      "last_seen_at": "2026-12-22T22:10:51.956470"
     },
     {
       "id": 1202845,
@@ -2036,7 +2303,7 @@
       ],
       "posted_at": "2026-12-11T06:07:56",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1205299,
@@ -2102,7 +2369,7 @@
       ],
       "posted_at": "2026-12-11T02:06:45",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1204113,
@@ -2153,7 +2420,7 @@
       ],
       "posted_at": "2026-12-11T01:17:00",
       "first_seen_at": "2026-12-11T19:19:44.846137",
-      "last_seen_at": "2026-12-21T19:15:22.075000"
+      "last_seen_at": "2026-12-22T19:15:25.216840"
     },
     {
       "id": 1205387,
@@ -2222,7 +2489,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1202828,
@@ -2307,7 +2574,7 @@
       ],
       "posted_at": "2026-12-10T06:45:52",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1202834,
@@ -2390,7 +2657,7 @@
       ],
       "posted_at": "2026-12-10T06:31:22",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1203603,
@@ -2449,14 +2716,14 @@
       ],
       "posted_at": "2026-12-10T06:14:49",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1202118,
       "title": "【27届校招】海外产品营销培训生",
       "company": "小鹏汽车",
       "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -2516,14 +2783,14 @@
       ],
       "posted_at": "2026-12-10T01:47:18.386000",
       "first_seen_at": "2026-12-10T19:50:53.564477",
-      "last_seen_at": "2026-12-21T19:36:24.029797"
+      "last_seen_at": "2026-12-22T19:36:20.769820"
     },
     {
       "id": 1202116,
       "title": "【27届校招】海外产品营销培训生",
       "company": "小鹏汽车",
       "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -2583,7 +2850,7 @@
       ],
       "posted_at": "2026-12-10T01:47:18.386000",
       "first_seen_at": "2026-12-10T19:50:38.067333",
-      "last_seen_at": "2026-12-21T19:36:02.787849"
+      "last_seen_at": "2026-12-22T19:35:59.953670"
     },
     {
       "id": 1205504,
@@ -2646,7 +2913,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-11T21:24:57.269338",
-      "last_seen_at": "2026-12-21T21:08:25.807313"
+      "last_seen_at": "2026-12-22T21:12:22.753276"
     },
     {
       "id": 1202925,
@@ -2695,7 +2962,7 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1198723,
@@ -2750,7 +3017,7 @@
       ],
       "posted_at": "2026-12-09T07:57:27",
       "first_seen_at": "2026-12-09T19:01:11.230689",
-      "last_seen_at": "2026-12-21T19:01:20.983699"
+      "last_seen_at": "2026-12-22T19:01:23.867469"
     },
     {
       "id": 1200592,
@@ -2806,14 +3073,14 @@
       ],
       "posted_at": "2026-12-09T06:48:12",
       "first_seen_at": "2026-12-09T20:46:44.072575",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1199938,
       "title": "项目申报专员（2027）(J12296)",
       "company": "新和成",
       "brand": "新和成",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3dD1sb15LAtY1xfeot1mVnQj.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1NHORR3nXhEFwZmW82hdIgS.png",
       "company_tags": [
         "listed"
       ],
@@ -2865,7 +3132,7 @@
       ],
       "posted_at": "2026-12-09T06:00:17",
       "first_seen_at": "2026-12-09T20:02:40.964938",
-      "last_seen_at": "2026-12-21T22:33:03.455071"
+      "last_seen_at": "2026-12-22T22:30:23.973750"
     },
     {
       "id": 1200889,
@@ -2926,14 +3193,14 @@
       ],
       "posted_at": "2026-12-09T04:08:37",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1199459,
       "title": "党建宣传岗",
       "company": "北京城建集团有限责任公司",
       "brand": "北京城建集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/VTurj1TSBaH3Mni1h1jyX9d.png",
       "company_tags": [
         "soe"
       ],
@@ -2993,14 +3260,14 @@
       ],
       "posted_at": "2026-12-09T00:00:00",
       "first_seen_at": "2026-12-09T19:30:36.121560",
-      "last_seen_at": "2026-12-21T19:48:56.099963"
+      "last_seen_at": "2026-12-22T19:41:12.846456"
     },
     {
       "id": 1199885,
       "title": "BBU代谢疼痛-中央市场部-市场管培生（降糖）-上海",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -3047,7 +3314,7 @@
       ],
       "posted_at": "2026-12-08T08:14:00",
       "first_seen_at": "2026-12-09T19:58:55.902216",
-      "last_seen_at": "2026-12-21T19:38:45.497856"
+      "last_seen_at": "2026-12-22T19:36:51.388269"
     },
     {
       "id": 1195848,
@@ -3117,14 +3384,14 @@
       ],
       "posted_at": "2026-12-07T07:26:49",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1195095,
       "title": "市场准入专员 - 北京(J21375)",
       "company": "联影医疗",
       "brand": "联影医疗",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qHZH91npEm44y6j6z2bQ4N2.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1KgkjB25Avbu43b65H3hnxic.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -3172,14 +3439,14 @@
       ],
       "posted_at": "2026-12-07T06:55:31",
       "first_seen_at": "2026-12-07T19:50:17.602975",
-      "last_seen_at": "2026-12-21T22:24:36.761092"
+      "last_seen_at": "2026-12-22T22:24:25.489448"
     },
     {
       "id": 1196257,
       "title": "TRAINEE: Corporate Communications Trainee, Asia Pacific",
       "company": "Societe Generale",
       "brand": "Societe Generale",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TDYpzH4jrpUpmqz33y06S.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fTj0z17EvYQ1Kdha32lGxSJ.png",
       "company_tags": [
         "foreign",
         "listed"
@@ -3218,7 +3485,7 @@
       ],
       "posted_at": "2026-12-06T05:00:00",
       "first_seen_at": "2026-12-07T21:19:03.030551",
-      "last_seen_at": "2026-12-21T20:59:17.224218"
+      "last_seen_at": "2026-12-22T20:36:52.354572"
     },
     {
       "id": 1193908,
@@ -3276,14 +3543,14 @@
       ],
       "posted_at": "2026-12-05T01:00:25",
       "first_seen_at": "2026-12-05T19:55:26.857831",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1194794,
       "title": "宣传文化岗",
       "company": "国家电投集团河北电力有限公司",
       "brand": "国家电投集团河北电力",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe",
         "listed"
@@ -3327,14 +3594,14 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:30:47.300101",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1194714,
       "title": "宣传文化岗",
       "company": "国家电投集团河北电力有限公司",
       "brand": "国家电投集团河北电力",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe",
         "listed"
@@ -3378,7 +3645,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:29:14.406699",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1192813,
@@ -3435,7 +3702,7 @@
       ],
       "posted_at": "2026-12-04T08:30:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1192704,
@@ -3501,14 +3768,14 @@
       ],
       "posted_at": "2026-12-04T08:30:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1192549,
       "title": "BBU代谢疼痛-中央市场-市场管培生（骨科）",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -3555,7 +3822,7 @@
       ],
       "posted_at": "2026-12-04T04:05:22",
       "first_seen_at": "2026-12-04T20:14:57.095234",
-      "last_seen_at": "2026-12-21T19:38:45.497856"
+      "last_seen_at": "2026-12-22T19:36:51.388269"
     },
     {
       "id": 1191685,
@@ -3608,7 +3875,7 @@
       ],
       "posted_at": "2026-12-04T01:31:25.119000",
       "first_seen_at": "2026-12-04T19:01:51.856722",
-      "last_seen_at": "2026-12-21T19:02:09.026353"
+      "last_seen_at": "2026-12-22T19:02:13.806337"
     },
     {
       "id": 1211268,
@@ -3659,7 +3926,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-16T19:15:11.713225",
-      "last_seen_at": "2026-12-21T19:15:22.075000"
+      "last_seen_at": "2026-12-22T19:15:25.216840"
     },
     {
       "id": 1191995,
@@ -3714,14 +3981,14 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:19:58.470650",
-      "last_seen_at": "2026-12-21T19:15:22.075000"
+      "last_seen_at": "2026-12-22T19:15:25.216840"
     },
     {
       "id": 1189754,
       "title": "市场专员",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -3768,7 +4035,7 @@
       "title": "营销管理岗",
       "company": "中旅投资-中旅投资三亚区域公司",
       "brand": "中国旅游集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/giSjB19HeF52j5Mul3DEjox.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/epIRjJAUAyypJqt3ahHLi.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229803261215900301",
       "status": "open",
@@ -3817,14 +4084,14 @@
       ],
       "posted_at": "2026-12-03T08:30:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1185569,
       "title": "2027校招-产品营销管培生（耐用）",
       "company": "白贝壳",
       "brand": "白贝壳",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/46OcKO2JRAry1QJOtF13DKP.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2EzdUw2FR1V2YlknI2h0Hez.png",
       "company_tags": [
         "unicorn"
       ],
@@ -3877,14 +4144,14 @@
       ],
       "posted_at": "2026-12-03T06:30:01",
       "first_seen_at": "2026-12-03T16:28:51.150657",
-      "last_seen_at": "2026-12-21T19:27:12.019261"
+      "last_seen_at": "2026-12-22T19:55:07.756395"
     },
     {
       "id": 1185941,
       "title": "市场品牌管培生-海外方向(J12582)",
       "company": "北京高能时代环境技术股份有限公司",
       "brand": "北京高能时代环境技术",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/XCchh4hGij83qmvGq23d4QM.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3E54aO4CeewSHzQ58J0R0I.png",
       "company_tags": [
         "listed"
       ],
@@ -3933,63 +4200,7 @@
       ],
       "posted_at": "2026-12-03T05:22:36",
       "first_seen_at": "2026-12-03T16:32:29.075253",
-      "last_seen_at": "2026-12-21T19:59:14.507663"
-    },
-    {
-      "id": 1192105,
-      "title": "市场专员-2027届",
-      "company": "小米集团",
-      "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://mi.jobs.feishu.cn/internship/position/7714999445800225062/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": null,
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "市场专员-2027届",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "办公软件，包括但不限于飞书线上文档，keynote",
-        "英语听说读写能力",
-        "素材及文档归纳与整理的逻辑"
-      ],
-      "posted_at": "2026-12-03T00:59:07.884000",
-      "first_seen_at": "2026-12-04T19:29:21.535885",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T20:15:16.833222"
     },
     {
       "id": 1189021,
@@ -4046,7 +4257,7 @@
       ],
       "posted_at": "2026-12-02T08:30:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1187485,
@@ -4099,7 +4310,7 @@
       ],
       "posted_at": "2026-12-02T04:11:18",
       "first_seen_at": "2026-12-03T17:38:44.122068",
-      "last_seen_at": "2026-12-21T21:00:49.969248"
+      "last_seen_at": "2026-12-22T21:10:48.353618"
     },
     {
       "id": 1190349,
@@ -4151,14 +4362,14 @@
       ],
       "posted_at": "2026-12-02T03:49:44",
       "first_seen_at": "2026-12-03T18:47:45.702384",
-      "last_seen_at": "2026-12-21T22:04:41.012170"
+      "last_seen_at": "2026-12-22T22:05:00.541237"
     },
     {
       "id": 1184602,
       "title": "2027-校招-开发者运营",
       "company": "声网",
       "brand": "声网",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3C31Zx3XcmYK2C4OrP1J3WHc.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1h85cc2IUqYj20fI85WStt.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -4214,14 +4425,14 @@
       ],
       "posted_at": "2026-12-02T02:55:10",
       "first_seen_at": "2026-12-03T16:10:57.606008",
-      "last_seen_at": "2026-12-21T21:15:27.245031"
+      "last_seen_at": "2026-12-22T21:07:36.724315"
     },
     {
       "id": 1183978,
       "title": "寿险云南分公司后援品宣方向 | 2027雏鹰管培生(J22572)",
       "company": "阳光保险",
       "brand": "阳光保险",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/e9bc30b15cc92f1c8cb7662092b8c1896add491f7ed64151419a88b5ee7c99df.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4t75BS3V1CXT494qUK3dLxp5.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -4269,14 +4480,14 @@
       ],
       "posted_at": "2026-12-02T02:51:26",
       "first_seen_at": "2026-12-03T16:04:36.180861",
-      "last_seen_at": "2026-12-21T19:05:09.100501"
+      "last_seen_at": "2026-12-22T19:06:57.593284"
     },
     {
       "id": 1188920,
       "title": "市场储备（校招）",
       "company": "海南顺丰速运有限公司",
       "brand": "海南顺丰速运",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sZcTl2QVngC3GcHfKB3GEi.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TzfG745CcmL2zwSEZ2caJZb.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229621781449674744",
       "status": "open",
@@ -4321,14 +4532,14 @@
       ],
       "posted_at": "2026-12-02T02:04:06",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1189704,
       "title": "政府事务专员",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -4433,14 +4644,14 @@
       ],
       "posted_at": "2026-12-02T01:35:13",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-21T21:44:23.193111"
+      "last_seen_at": "2026-12-22T21:36:23.388913"
     },
     {
       "id": 1189703,
       "title": "政府事务专员",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -4500,7 +4711,7 @@
       "title": "市场专员",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -4555,7 +4766,7 @@
       "title": "战略管培生",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -4608,7 +4819,7 @@
       ],
       "posted_at": "2026-12-01T03:19:51",
       "first_seen_at": "2026-12-03T17:15:57.154312",
-      "last_seen_at": "2026-12-21T19:38:45.497856"
+      "last_seen_at": "2026-12-22T19:36:51.388269"
     },
     {
       "id": 1186219,
@@ -4669,7 +4880,7 @@
       ],
       "posted_at": "2026-12-01T01:44:57.127000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-21T19:27:16.183705"
+      "last_seen_at": "2026-12-22T19:25:13.730560"
     },
     {
       "id": 1186439,
@@ -4727,7 +4938,7 @@
       ],
       "posted_at": "2026-12-01T00:00:00",
       "first_seen_at": "2026-12-03T16:47:45.980463",
-      "last_seen_at": "2026-12-21T19:29:17.976473"
+      "last_seen_at": "2026-12-22T19:29:18.922309"
     },
     {
       "id": 1183080,
@@ -4788,7 +4999,7 @@
       ],
       "posted_at": "2026-12-01T00:00:00",
       "first_seen_at": "2026-11-30T21:31:13.408612",
-      "last_seen_at": "2026-12-21T19:29:21.026824"
+      "last_seen_at": "2026-12-22T19:29:22.032846"
     },
     {
       "id": 1180419,
@@ -4847,7 +5058,7 @@
       ],
       "posted_at": "2026-12-01T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1184703,
@@ -4909,14 +5120,14 @@
       ],
       "posted_at": "2026-11-30T23:10:41.859000",
       "first_seen_at": "2026-12-03T16:11:38.968709",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1201098,
       "title": "本科-市场助理-00160986",
       "company": "思特奇",
       "brand": "思特奇",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3h44Ja1WgYOqVjsf9MLtkX.png",
       "company_tags": [
         "listed"
       ],
@@ -4964,14 +5175,14 @@
       ],
       "posted_at": "2026-11-30T21:18:49",
       "first_seen_at": "2026-12-09T21:24:57.568133",
-      "last_seen_at": "2026-12-21T20:46:59.303624"
+      "last_seen_at": "2026-12-22T20:38:41.937318"
     },
     {
       "id": 1187184,
       "title": "盒马星管培生（市场/传播方向）",
       "company": "阿里巴巴",
       "brand": "阿里巴巴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PqUqJHKy2915gkQT3ERVKD.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3f1YCQ2PACF4pahkiDTxY4.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -5026,7 +5237,7 @@
       ],
       "posted_at": "2026-11-30T17:46:00",
       "first_seen_at": "2026-12-03T17:25:52.102500",
-      "last_seen_at": "2026-12-21T19:54:58.338691"
+      "last_seen_at": "2026-12-22T19:46:44.663165"
     },
     {
       "id": 1183747,
@@ -5081,7 +5292,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:09:56",
       "first_seen_at": "2026-11-30T23:15:11.997425",
-      "last_seen_at": "2026-12-21T20:40:35.982996"
+      "last_seen_at": "2026-12-22T20:54:35.528842"
     },
     {
       "id": 1183749,
@@ -5135,7 +5346,7 @@
       ],
       "posted_at": "2026-11-30T16:01:53",
       "first_seen_at": "2026-11-30T23:15:11.997425",
-      "last_seen_at": "2026-12-21T20:40:35.982996"
+      "last_seen_at": "2026-12-22T20:54:35.528842"
     },
     {
       "id": 1188713,
@@ -5190,7 +5401,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1188708,
@@ -5245,14 +5456,14 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1188614,
       "title": "企划岗（国有正式编制）",
       "company": "新华人寿保险股份有限公司金华中心支公司",
       "brand": "新华人寿保险股份有限公司金华中心支公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3GC14m2KwiID2YL7IVTAtZP.png",
       "company_tags": [
         "listed"
       ],
@@ -5296,7 +5507,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1182763,
@@ -5346,14 +5557,14 @@
       "skills": [],
       "posted_at": "2026-11-30T15:49:43",
       "first_seen_at": "2026-11-30T21:11:30.078273",
-      "last_seen_at": "2026-12-21T19:01:07.403764"
+      "last_seen_at": "2026-12-22T19:01:09.974758"
     },
     {
       "id": 1183530,
       "title": "深蓝汽车-产品推广(J28598)",
       "company": "深蓝汽车科技有限公司",
       "brand": "深蓝汽车科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Xs3sX1CCJ9Z4cqFDq4qkatP.png",
       "company_tags": [
         "soe",
         "unicorn",
@@ -5405,14 +5616,14 @@
       ],
       "posted_at": "2026-11-30T15:41:47",
       "first_seen_at": "2026-11-30T22:26:59.393407",
-      "last_seen_at": "2026-12-21T20:11:01.414293"
+      "last_seen_at": "2026-12-22T20:26:47.400775"
     },
     {
       "id": 1182636,
       "title": "营销会务专员",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -5463,14 +5674,14 @@
       ],
       "posted_at": "2026-11-30T15:00:54",
       "first_seen_at": "2026-11-30T21:03:57.866177",
-      "last_seen_at": "2026-12-21T19:38:45.497856"
+      "last_seen_at": "2026-12-22T19:36:51.388269"
     },
     {
       "id": 1180790,
       "title": "【中山分校】市场专员",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -5578,7 +5789,7 @@
       ],
       "posted_at": "2026-11-27T19:40:10",
       "first_seen_at": "2026-11-27T19:11:07.339618",
-      "last_seen_at": "2026-12-21T19:03:09.745741"
+      "last_seen_at": "2026-12-22T19:03:12.113476"
     },
     {
       "id": 1179318,
@@ -5640,7 +5851,7 @@
       ],
       "posted_at": "2026-11-27T17:55:05",
       "first_seen_at": "2026-11-27T23:09:02.360919",
-      "last_seen_at": "2026-12-21T20:40:35.982996"
+      "last_seen_at": "2026-12-22T20:54:35.528842"
     },
     {
       "id": 1182764,
@@ -5690,7 +5901,7 @@
       "skills": [],
       "posted_at": "2026-11-27T16:42:37",
       "first_seen_at": "2026-11-30T21:11:30.078273",
-      "last_seen_at": "2026-12-21T19:01:07.403764"
+      "last_seen_at": "2026-12-22T19:01:09.974758"
     },
     {
       "id": 1179122,
@@ -5747,7 +5958,7 @@
       ],
       "posted_at": "2026-11-27T15:34:05",
       "first_seen_at": "2026-11-27T22:41:41.606470",
-      "last_seen_at": "2026-12-21T19:51:10.415276"
+      "last_seen_at": "2026-12-22T20:07:11.970546"
     },
     {
       "id": 1177773,
@@ -5808,14 +6019,14 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-27T19:53:27.317910",
-      "last_seen_at": "2026-12-21T20:30:41.864168"
+      "last_seen_at": "2026-12-22T20:38:23.432091"
     },
     {
       "id": 270881,
       "title": "技术合作/生态建设工程师",
       "company": "超聚变",
       "brand": "超聚变",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TzIk93Rcr2J31fDiE2hn5Hr.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2ALuK74spr6S14KU8A3AJHm9.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -5852,14 +6063,14 @@
       "skills": [],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-09-17T17:01:07.261830",
-      "last_seen_at": "2026-12-21T19:50:57.854493"
+      "last_seen_at": "2026-12-22T20:34:52.418775"
     },
     {
       "id": 1176326,
       "title": "长春营销顾问（2027届）(J11766)",
       "company": "新点软件",
       "brand": "新点软件",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3NWwYH2fWnEr3WYXwE2VuNSb.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2xT6bY3flwqm1QcPVw4wAxGI.png",
       "company_tags": [
         "listed"
       ],
@@ -5916,14 +6127,14 @@
       ],
       "posted_at": "2026-11-26T16:59:42",
       "first_seen_at": "2026-11-26T23:11:50.128916",
-      "last_seen_at": "2026-12-21T20:54:36.585989"
+      "last_seen_at": "2026-12-22T21:08:36.866391"
     },
     {
       "id": 1176327,
       "title": "呼和浩特营销顾问（2027届）(J11765)",
       "company": "新点软件",
       "brand": "新点软件",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3NWwYH2fWnEr3WYXwE2VuNSb.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2xT6bY3flwqm1QcPVw4wAxGI.png",
       "company_tags": [
         "listed"
       ],
@@ -5980,7 +6191,7 @@
       ],
       "posted_at": "2026-11-26T16:58:32",
       "first_seen_at": "2026-11-26T23:11:50.128916",
-      "last_seen_at": "2026-12-21T20:54:36.585989"
+      "last_seen_at": "2026-12-22T21:08:36.866391"
     },
     {
       "id": 1173891,
@@ -6035,14 +6246,14 @@
       "skills": [],
       "posted_at": "2026-11-26T16:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1176405,
       "title": "内容营销",
       "company": "礼意久久",
       "brand": "礼意久久",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1phk6t1rMDaC4zwNfp4dGwpr.png",
       "company_tags": [],
       "url": "https://liyi99.zhiye.com/campus/detail?jobAdId=0f765fa4-296d-42c8-adea-e484de028a79",
       "status": "open",
@@ -6092,7 +6303,7 @@
       ],
       "posted_at": "2026-11-26T14:35:47",
       "first_seen_at": "2026-11-26T23:24:17.174361",
-      "last_seen_at": "2026-12-21T21:56:48.773445"
+      "last_seen_at": "2026-12-22T21:54:53.524052"
     },
     {
       "id": 1176411,
@@ -6142,14 +6353,14 @@
       ],
       "posted_at": "2026-11-26T11:19:44",
       "first_seen_at": "2026-11-26T23:24:55.145369",
-      "last_seen_at": "2026-12-21T22:08:51.152142"
+      "last_seen_at": "2026-12-22T22:08:48.329560"
     },
     {
       "id": 1175968,
       "title": "海外投放优化师-校招",
       "company": "多比特信息",
       "brand": "多比特信息",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1jfO9M3VwpRy44iq0ars8TR.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/6xwBf2u1kma4BAnUv1RnWNj.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/campus-recruitment/wedobest/46167#/job/7ba95032-7244-4995-8f83-2ef5e7d99b7d",
       "status": "open",
@@ -6194,7 +6405,7 @@
       ],
       "posted_at": "2026-11-26T10:40:32",
       "first_seen_at": "2026-11-26T21:48:56.661574",
-      "last_seen_at": "2026-12-21T21:04:32.915411"
+      "last_seen_at": "2026-12-22T20:57:59.480510"
     },
     {
       "id": 1172767,
@@ -6248,7 +6459,7 @@
       ],
       "posted_at": "2026-11-25T17:49:34",
       "first_seen_at": "2026-11-25T21:27:41.042077",
-      "last_seen_at": "2026-12-21T21:04:36.100709"
+      "last_seen_at": "2026-12-22T20:57:14.496430"
     },
     {
       "id": 1172935,
@@ -6304,7 +6515,7 @@
       ],
       "posted_at": "2026-11-25T15:21:21",
       "first_seen_at": "2026-11-25T21:33:31.266734",
-      "last_seen_at": "2026-12-21T21:25:31.808464"
+      "last_seen_at": "2026-12-22T21:19:22.156055"
     },
     {
       "id": 1172926,
@@ -6360,7 +6571,7 @@
       ],
       "posted_at": "2026-11-25T15:21:21",
       "first_seen_at": "2026-11-25T21:33:03.635983",
-      "last_seen_at": "2026-12-21T20:19:27.500931"
+      "last_seen_at": "2026-12-22T20:16:10.675247"
     },
     {
       "id": 1173064,
@@ -6414,14 +6625,14 @@
       ],
       "posted_at": "2026-11-25T15:04:41",
       "first_seen_at": "2026-11-25T21:44:03.053000",
-      "last_seen_at": "2026-12-21T19:33:50.696198"
+      "last_seen_at": "2026-12-22T19:31:47.968285"
     },
     {
       "id": 1170467,
       "title": "营销管理",
       "company": "中信重工机械股份有限公司",
       "brand": "中信重工机械",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3lPTsZaEMdn4dX1JI3UZ47m.png",
       "company_tags": [
         "soe",
         "listed"
@@ -6474,7 +6685,7 @@
       ],
       "posted_at": "2026-11-25T14:45:33",
       "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1171368,
@@ -6527,7 +6738,7 @@
       ],
       "posted_at": "2026-11-25T14:25:54",
       "first_seen_at": "2026-11-25T19:37:22.906413",
-      "last_seen_at": "2026-12-21T21:06:22.679955"
+      "last_seen_at": "2026-12-22T21:08:28.709759"
     },
     {
       "id": 1172878,
@@ -6585,14 +6796,14 @@
       ],
       "posted_at": "2026-11-25T14:15:10",
       "first_seen_at": "2026-11-25T21:30:19.220743",
-      "last_seen_at": "2026-12-21T20:03:22.818492"
+      "last_seen_at": "2026-12-22T20:01:33.217130"
     },
     {
       "id": 1173252,
       "title": "游戏广告创意策划（休闲项目）(J13755)",
       "company": "点点互动",
       "brand": "点点互动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Gk2rxa3DGT1n8bcLtklc3.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kX5x51MRPc91d9hAU3MqmQm.png",
       "company_tags": [
         "unicorn"
       ],
@@ -6641,7 +6852,7 @@
       ],
       "posted_at": "2026-11-25T12:49:43",
       "first_seen_at": "2026-11-25T22:23:12.441174",
-      "last_seen_at": "2026-12-21T20:13:22.694647"
+      "last_seen_at": "2026-12-22T20:28:42.936980"
     },
     {
       "id": 1172252,
@@ -6695,7 +6906,7 @@
       ],
       "posted_at": "2026-11-25T10:04:40",
       "first_seen_at": "2026-11-25T20:34:14.215624",
-      "last_seen_at": "2026-12-21T19:19:05.644623"
+      "last_seen_at": "2026-12-22T19:19:08.957721"
     },
     {
       "id": 1172900,
@@ -6754,14 +6965,14 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T21:31:58.623906",
-      "last_seen_at": "2026-12-21T19:29:17.976473"
+      "last_seen_at": "2026-12-22T19:29:18.922309"
     },
     {
       "id": 1171735,
       "title": "商务专员",
       "company": "国金大厦发展有限公司",
       "brand": "国金大厦发展",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -6814,7 +7025,7 @@
       "title": "市场营销",
       "company": "《经济参考报》社有限责任公司",
       "brand": "《经济参考报》社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -6870,7 +7081,7 @@
       "title": "【27校招】管培生-市场品牌管理",
       "company": "王老吉饮料集团",
       "brand": "王老吉饮料集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2AwKEb5veKl5iJndIUifj.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Sh41g3NaHaC4FdbDJ4p4MHR.png",
       "company_tags": [
         "listed"
       ],
@@ -6919,7 +7130,7 @@
       "skills": [],
       "posted_at": "2026-11-24T21:10:38",
       "first_seen_at": "2026-11-24T23:17:36.584390",
-      "last_seen_at": "2026-12-21T22:33:38.216591"
+      "last_seen_at": "2026-12-22T22:33:16.346733"
     },
     {
       "id": 1169831,
@@ -6983,7 +7194,7 @@
       ],
       "posted_at": "2026-11-24T15:37:58",
       "first_seen_at": "2026-11-24T23:21:18.274250",
-      "last_seen_at": "2026-12-21T22:12:32.830595"
+      "last_seen_at": "2026-12-22T22:10:53.475917"
     },
     {
       "id": 1169249,
@@ -7038,14 +7249,14 @@
       ],
       "posted_at": "2026-11-24T15:07:18",
       "first_seen_at": "2026-11-24T21:38:30.572672",
-      "last_seen_at": "2026-12-21T19:23:54.944903"
+      "last_seen_at": "2026-12-22T19:22:28.379288"
     },
     {
       "id": 1169698,
       "title": "技术传播海外专员",
       "company": "曦诺未来",
       "brand": "曦诺未来",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1usUfv3ptci42UihvUesgAc.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/31KhLr4mxZEW16cQKL2ccMQR.png",
       "company_tags": [],
       "url": "https://xynovatech.zhiye.com/campus/detail?jobAdId=cabb3950-67d7-4c04-9790-b595dca0d2f5",
       "status": "open",
@@ -7100,7 +7311,7 @@
       ],
       "posted_at": "2026-11-24T12:01:05",
       "first_seen_at": "2026-11-24T23:01:38.907277",
-      "last_seen_at": "2026-12-21T22:36:32.062340"
+      "last_seen_at": "2026-12-22T22:34:39.368958"
     },
     {
       "id": 1169798,
@@ -7174,7 +7385,7 @@
       ],
       "posted_at": "2026-11-24T11:29:54",
       "first_seen_at": "2026-11-24T23:16:47.914300",
-      "last_seen_at": "2026-12-21T19:43:26.988462"
+      "last_seen_at": "2026-12-22T20:01:28.082207"
     },
     {
       "id": 1169341,
@@ -7229,14 +7440,14 @@
       ],
       "posted_at": "2026-11-24T09:56:28",
       "first_seen_at": "2026-11-24T21:45:42.538596",
-      "last_seen_at": "2026-12-21T21:05:58.045025"
+      "last_seen_at": "2026-12-22T20:58:58.236478"
     },
     {
       "id": 1168236,
       "title": "营销运营",
       "company": "中国新闻发展有限责任公司甘肃分公司",
       "brand": "中国新闻发展有限责任公司甘肃分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -7296,7 +7507,7 @@
       "title": "营销运营",
       "company": "中国新闻发展有限责任公司云南分公司",
       "brand": "中国新闻发展有限责任公司云南分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -7358,7 +7569,7 @@
       "title": "营销运营",
       "company": "中国新闻发展有限责任公司广东分公司",
       "brand": "中国新闻发展有限责任公司广东分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -7421,7 +7632,7 @@
       "title": "营销运营",
       "company": "中国新闻发展有限责任公司山东分公司",
       "brand": "中国新闻发展有限责任公司山东分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -7484,7 +7695,7 @@
       "title": "营销运营",
       "company": "中国经济信息社有限公司",
       "brand": "中国经济信息社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -7539,7 +7750,7 @@
       "title": "融媒体\n传播运营",
       "company": "中国新闻发展有限责任公司浙江分公司",
       "brand": "中国新闻发展有限责任公司浙江分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -7600,7 +7811,7 @@
       "title": "营销运营",
       "company": "中国新闻发展有限责任公司辽宁分公司",
       "brand": "中国新闻发展有限责任公司辽宁分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -7663,7 +7874,7 @@
       "title": "营销运营",
       "company": "中国新闻发展有限责任公司河北分公司",
       "brand": "中国新闻发展有限责任公司河北分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -7725,7 +7936,7 @@
       "title": "营销运营",
       "company": "新华网天津分公司",
       "brand": "新华网天津分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -7789,7 +8000,7 @@
       "title": "营销运营",
       "company": "新华网北京分公司",
       "brand": "新华网北京分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -7846,753 +8057,6 @@
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T19:51:56.063462",
       "last_seen_at": "2026-12-11T15:21:39.746265"
-    },
-    {
-      "id": 1166302,
-      "title": "英语营销管培生",
-      "company": "龙蟠科技",
-      "brand": "龙蟠科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/BGbQa45c2SK3YNtMSWm90p.gif",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://lopal.zhiye.com/campus/detail?jobAdId=bf735fb4-de37-4649-a918-6e1e10ff6c98",
-      "status": "open",
-      "cities": [
-        "南京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "海外市场",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "英语",
-        "机械类",
-        "工商管理",
-        "市场营销"
-      ],
-      "graduation_requirement": "27届本科及以上学历，专业不限；国际贸易、市场营销、工商管理、英语、材料 / 化工、机械等专业优先；",
-      "major_requirement": "专业不限；国际贸易、市场营销、工商管理、英语、材料 / 化工、机械等专业优先",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语可作为工作语言",
-        "CET-6 / 专四专八 / IELTS 6.5+ / TOEFL 90+ 或同等水平",
-        "主持英文会议",
-        "撰写商务邮件与项目文档",
-        "Office（Excel 数据处理、PPT 方案呈现）"
-      ],
-      "posted_at": "2026-11-23T16:52:17",
-      "first_seen_at": "2026-11-23T22:48:02.877881",
-      "last_seen_at": "2026-12-21T21:48:54.553437"
-    },
-    {
-      "id": 1165838,
-      "title": "泰康医疗2027届管培生—市场推广岗(J90856)",
-      "company": "泰康保险集团股份有限公司",
-      "brand": "泰康",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
-      "company_tags": [],
-      "url": "https://jobtaikang.zhiye.com/campus/detail?jobAdId=5c38b9b5-04ba-4ce4-8b9b-3fd9f525cb6f",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "市场/公关/广告",
-      "subcategory": "推广/投放",
-      "category_l3": "市场推广/地推",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "公共卫生与预防医学类",
-        "市场营销"
-      ],
-      "graduation_requirement": "泰康医疗2027届管培生—市场推广岗(J90856)\n2027届应届硕博；",
-      "major_requirement": "市场营销、经管类、公共卫生或其他医学相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "文案与活动方案独立撰写能力",
-        "基础数据分析能力"
-      ],
-      "posted_at": "2026-11-23T14:46:41",
-      "first_seen_at": "2026-11-23T21:50:32.625722",
-      "last_seen_at": "2026-12-21T21:00:49.969248"
-    },
-    {
-      "id": 1163500,
-      "title": "北汽福田2026届校园招聘-海外营销经理",
-      "company": "北汽福田汽车股份有限公司诸城奥铃汽车厂",
-      "brand": "北汽集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3mNZc413GN23PAMTQ2ZJEMV.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228365614312328357",
-      "status": "open",
-      "cities": [
-        "潍坊"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "潍坊"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "海外市场",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "经济学类",
-        "经济学",
-        "经济统计学",
-        "商务经济学",
-        "数字经济",
-        "金融学类",
-        "金融学",
-        "外国语言文学类",
-        "新闻传播学类",
-        "新闻学",
-        "广告学",
-        "传播学",
-        "网络与新媒体",
-        "机械类",
-        "计算机类",
-        "管理科学与工程类",
-        "计算金融",
-        "工商管理类",
-        "电子商务类",
-        "设计学类",
-        "视觉传达设计",
-        "数字媒体艺术",
-        "新媒体艺术"
-      ],
-      "graduation_requirement": "北汽福田2026届校园招聘-海外营销经理",
-      "major_requirement": "英语CET4 425分及以上(其他外语同等水平亦可)，外国语言文学类（阿拉伯语、西班牙语、德语、翻译、葡萄牙语、俄语等小语种）、机械类（车辆工程、工业设计、过程装备与控制工程、机械电子工程、机械工程、机械工艺技术、机械设计制造及其自动化、汽车服务工程、新能源汽车工程、应急装备技术与工程、智能车辆工程、智能制造工程、汽车维修工程教育等）、计算机类（数字媒体技术、新媒体技术等）、电子商务类（电子商务、电子商务及法律等）、工商管理类（市场营销、工商管理、市场营销等）、管理科学与工程类（管理科学、计算金融等）、金融学类（金融学等）、经济学类（经济统计学、经济学、商务经济学、数字经济等）、新闻传播类（传播学、广告学、网络与新媒体、新闻学等）、设计学类（视觉传达设计、数字媒体艺术、新媒体艺术等）等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 8000,
-      "salary_max": 12000,
-      "skills": [
-        "英语CET4 425分及以上(其他外语同等水平亦可)",
-        "沟通协调能力与人际交往能力",
-        "Excel、word、PPT等office办公软件"
-      ],
-      "posted_at": "2026-11-23T14:40:00",
-      "first_seen_at": "2026-11-23T19:00:18.922099",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1166354,
-      "title": "营销管培生",
-      "company": "丹东壹品慧生活科技有限公司",
-      "brand": "丹东壹品慧生活科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kG55r2rehey39DbmR4nBJ4D.svg",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://chinagasholdings.zhiye.com/campus/detail?jobAdId=320a466e-3a6d-4154-a8f1-880c99f92abe",
-      "status": "open",
-      "cities": [
-        "沈阳",
-        "大连",
-        "丹东",
-        "抚顺",
-        "辽阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": "沈阳"
-        },
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": "大连"
-        },
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": "丹东"
-        },
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": "抚顺"
-        },
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": "辽阳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "活动策划执行",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "工商管理",
-        "市场营销",
-        "电子商务"
-      ],
-      "graduation_requirement": "学历：2027年应届毕业生，统招本科及以上学历，市场营销、电子商务、工商管理、零售管理等相关专业优先，沈阳 / 大连本地高校毕业生优先。",
-      "major_requirement": "市场营销、电子商务、工商管理、零售管理等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "沟通表达与商务洽谈能力",
-        "Excel 等办公软件"
-      ],
-      "posted_at": "2026-11-23T13:58:16",
-      "first_seen_at": "2026-11-23T23:01:12.588480",
-      "last_seen_at": "2026-12-21T20:13:01.631692"
-    },
-    {
-      "id": 1166140,
-      "title": "市场专员（拉美）(J20697)",
-      "company": "传音控股",
-      "brand": "传音控股",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/c66c3169d4ce418ff921f0ff19dff0ed806be8f97ef5f564ca57b2701fded5c4.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://transsion.zhiye.com/campus/detail?jobAdId=668b4fac-9f4f-4ed6-8e75-8ebcaad74946",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "海外市场",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "西班牙语",
-        "市场营销"
-      ],
-      "graduation_requirement": "2027届统招本科及以上应届生，西班牙语、国际贸易、市场营销、经管类等相关专业优先；",
-      "major_requirement": "2027届统招本科及以上应届生，西班牙语、国际贸易、市场营销、经管类等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "西班牙语可作为工作语言",
-        "英语流利",
-        "听说读写熟练",
-        "数据复盘与落地执行能力"
-      ],
-      "posted_at": "2026-11-23T13:52:06",
-      "first_seen_at": "2026-11-23T22:09:40.055355",
-      "last_seen_at": "2026-12-21T22:10:28.429365"
-    },
-    {
-      "id": 1168283,
-      "title": "品牌管理培训生",
-      "company": "网易游戏",
-      "brand": "网易游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BnYAU4oi1M944HSAYuCEa.ico",
-      "company_tags": [],
-      "url": "https://campus.game.163.com/app/detail/index?id=4898&projectId=104",
-      "status": "open",
-      "cities": [
-        "杭州",
-        "上海",
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-23T09:33:17",
-      "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-21T20:41:00.493235"
-    },
-    {
-      "id": 1168284,
-      "title": "发行管培生",
-      "company": "网易互娱",
-      "brand": "网易互娱",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BnYAU4oi1M944HSAYuCEa.ico",
-      "company_tags": [],
-      "url": "https://campus.game.163.com/app/detail/index?id=4905&projectId=104",
-      "status": "open",
-      "cities": [
-        "杭州",
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "各类游戏产品及游戏渠道",
-        "网感",
-        "文案创作",
-        "短视频策划",
-        "新媒体运营",
-        "逻辑分析及规划设计能力",
-        "商务谈判素质"
-      ],
-      "posted_at": "2026-11-23T09:33:05",
-      "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-21T20:41:00.493235"
-    },
-    {
-      "id": 1165122,
-      "title": "校招 - 用户研究【体系搭建岗】",
-      "company": "蔚来",
-      "brand": "蔚来",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://nio.jobs.feishu.cn/campus/position/7711282078461282569/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "市场/公关/广告",
-      "subcategory": "调研分析",
-      "category_l3": "商业数据分析",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "统计学",
-        "数据科学",
-        "计算机类",
-        "数据科学与大数据技术"
-      ],
-      "graduation_requirement": "本岗位面向 2027 届应届毕业生\n2027 届本科及以上应届毕业生，统计学、数据科学、计算机、人机交互等相关专业优先。",
-      "major_requirement": "2027 届本科及以上应届毕业生，统计学、数据科学、计算机、人机交互等相关专业优先。",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "AI 工具",
-        "应用大模型解决工作中的难题与挑战",
-        "Python 或 SQL 基础",
-        "简单的数据处理（如 Pandas 清洗、Excel 自动化）",
-        "基本统计分析方法（如描述统计、T 检验、相关性分析）",
-        "英语读写"
-      ],
-      "posted_at": "2026-11-23T08:33:37.865000",
-      "first_seen_at": "2026-11-23T20:31:52.948261",
-      "last_seen_at": "2026-12-21T19:25:02.393385"
-    },
-    {
-      "id": 1163310,
-      "title": "菲律宾IP营销 - TikTok Shop",
-      "company": "字节跳动",
-      "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
-      "company_tags": [
-        "internet",
-        "unicorn"
-      ],
-      "url": "https://jobs.bytedance.com/campus/position/7711275659775723829/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届获得本科及以上学历；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语听说读写能力",
-        "项目管理能力",
-        "跨部门沟通协调",
-        "营销创意策划能力",
-        "社交媒体短视频及直播玩法"
-      ],
-      "posted_at": "2026-11-23T08:10:53.290000",
-      "first_seen_at": "2026-11-23T19:00:18.926095",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
-    },
-    {
-      "id": 1163499,
-      "title": "北汽福田2026届校园招聘-国内营销经理",
-      "company": "北汽福田汽车股份有限公司诸城奥铃汽车厂",
-      "brand": "北汽集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3mNZc413GN23PAMTQ2ZJEMV.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228365670549556382",
-      "status": "open",
-      "cities": [
-        "潍坊"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "潍坊"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "经济学类",
-        "经济学",
-        "经济统计学",
-        "商务经济学",
-        "数字经济",
-        "金融学类",
-        "金融学",
-        "新闻传播学类",
-        "新闻学",
-        "广告学",
-        "传播学",
-        "网络与新媒体",
-        "机械类",
-        "计算机类",
-        "管理科学与工程类",
-        "计算金融",
-        "工商管理类",
-        "电子商务类",
-        "设计学类",
-        "视觉传达设计",
-        "数字媒体艺术",
-        "新媒体艺术"
-      ],
-      "graduation_requirement": "北汽福田2026届校园招聘-国内营销经理",
-      "major_requirement": "机械类（车辆工程、工业设计、过程装备与控制工程、机械电子工程、机械工程、机械工艺技术、机械设计制造及其自动化、汽车服务工程、新能源汽车工程、应急装备技术与工程、智能车辆工程、智能制造工程、汽车维修工程教育等）、计算机类（数字媒体技术、新媒体技术等）、电子商务类（电子商务、电子商务及法律等）、工商管理类（市场营销、工商管理、市场营销教育等）、管理科学与工程类（管理科学、计算金融等）、金融学类（金融学等）、经济学类（经济统计学、经济学、商务经济学、数字经济等）、新闻传播类（传播学、广告学、网络与新媒体、新闻学等）、设计学类（视觉传达设计、数字媒体艺术、新媒体艺术等）等相关专业优先。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 8000,
-      "salary_max": 12000,
-      "skills": [],
-      "posted_at": "2026-11-23T08:00:00",
-      "first_seen_at": "2026-11-23T19:00:18.922099",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1166375,
-      "title": "会议活动执行(J14200)",
-      "company": "厦门建发集团有限公司",
-      "brand": "厦门建发集团",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://chinacdc.zhiye.com/zwxq?jobId=561326289",
-      "status": "open",
-      "cities": [
-        "厦门"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "福建",
-          "city": "厦门"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "会务/会展执行",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [
-        "会展经济与管理"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，会展经济与管理相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-23T23:05:12.848963",
-      "last_seen_at": "2026-12-21T21:44:22.720925"
-    },
-    {
-      "id": 1160874,
-      "title": "会展策划/会展设计",
-      "company": "亚太建设科技信息研究院有限公司",
-      "brand": "亚太建设科技信息研究院",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=227916047234108804",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "会务/会展策划",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-20T21:42:29.871479",
-      "last_seen_at": "2026-12-21T19:25:03.646825"
     }
   ]
 }
