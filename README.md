@@ -1,8 +1,8 @@
 # 2027 市场营销校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的市场营销方向的校招岗位（含市场营销、品牌公关、推广投放与市场调研等岗位），兼顾 2026 届春招补录与 2027 届校招，共 **126** 个，每天自动更新。
+最近 30 天企业官网新发布的市场营销方向的校招岗位（含市场营销、品牌公关、推广投放与市场调研等岗位），兼顾 2026 届春招补录与 2027 届校招，共 **117** 个，每天自动更新。
 
-最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>126</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/marketing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_marketing_campus">锦鲤求职 · 市场营销校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>117</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/marketing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_marketing_campus">锦鲤求职 · 市场营销校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/campus/marketing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_marketing_campus">
@@ -30,18 +30,20 @@
 
 ## 目录
 
-- [市场营销](#市场营销)（75）
-- [公关](#公关)（16）
+- [市场营销](#市场营销)（70）
 - [推广/投放](#推广投放)（16）
+- [公关](#公关)（16）
 - [政府事务](#政府事务)（10）
-- [调研分析](#调研分析)（7）
-- [广告](#广告)（1）
+- [调研分析](#调研分析)（4）
 - [其他](#其他)（1）
 
 ## 市场营销
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **中科光电** | **[国际营销策划岗](https://jinliqiuzhi.com/jobs/1224098.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 合肥 | 2026-12-24 | — |
+| **Renesas Electronics** | **[2027NCG, Product Marketing Specilist](https://jinliqiuzhi.com/jobs/1224849.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 深圳 | 2026-12-24 | — |
+| **中国轻工业联合会** | **[手工艺产业部展览处工作人员](https://jinliqiuzhi.com/jobs/1224721.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 北京 | 2026-12-24 | — |
 | **科伦博泰** | **[雅安嘉讯-区域市场专员（北区）(J13698)](https://jinliqiuzhi.com/jobs/1221745.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 北京 | 2026-12-23 | — |
 | **科伦药业** | **[雅安嘉讯-区域市场专员（北区）(J13698)](https://jinliqiuzhi.com/jobs/1221671.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 北京 | 2026-12-23 | — |
 | **中青博联整合营销顾问** | **[【2026校招】会展客户专员-北京](https://jinliqiuzhi.com/jobs/1220141.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 北京 | 2026-12-22 | — |
@@ -52,7 +54,6 @@
 | **广东金羊发行** | **[营销专员](https://jinliqiuzhi.com/jobs/1218685.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 广州 | 2026-12-21 | — |
 | **中青旅博汇会展运营管理** | **[文创活动营销（应届）](https://jinliqiuzhi.com/jobs/1217618.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 深圳 | 2026-12-20 | — |
 | **杰瑞智算科技公司** | **[27届-市场营销专员-深圳(J14983)](https://jinliqiuzhi.com/jobs/1217040.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 深圳 | 2026-12-19 | — |
-| **Renesas Electronics** | **[2027NCG, Product Marketing Specialist](https://jinliqiuzhi.com/jobs/1216428.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 深圳 | 2026-12-18 | — |
 | **南京世和基因** | **[市场专员（非营销）](https://jinliqiuzhi.com/jobs/1213246.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 南京 | 2026-12-17 | — |
 | **白贝壳** | **[2027校招-产品营销管培生（洗护）](https://jinliqiuzhi.com/jobs/1213820.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 杭州 | 2026-12-17 | — |
 | **中外运集装箱运输** | **[市场拓展(J10341)](https://jinliqiuzhi.com/jobs/1214057.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 天津 | 2026-12-17 | — |
@@ -86,7 +87,7 @@
 | **河南汇融国际猎头** | **[清原集团营销管培生（清原集团校招）](https://jinliqiuzhi.com/jobs/1211268.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 青岛 | 2026-12-04 | — |
 | ↳ | **[营销管培生（清原集团校招）](https://jinliqiuzhi.com/jobs/1191995.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 青岛 | 2026-12-04 | — |
 | **中国旅游集团** | **[营销管理岗](https://jinliqiuzhi.com/jobs/1188886.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 三亚 | 2026-12-03 | — |
-| **白贝壳** | **[2027校招-产品营销管培生（耐用）](https://jinliqiuzhi.com/jobs/1185569.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 杭州 | 2026-12-03 | — |
+| ↳ | **[营销管理岗](https://jinliqiuzhi.com/jobs/1188772.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 广州 | 2026-12-03 | — |
 | **北京高能时代环境技术** | **[市场品牌管培生-海外方向(J12582)](https://jinliqiuzhi.com/jobs/1185941.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | — | 2026-12-03 | — |
 | **中国旅游集团** | **[IP策划](https://jinliqiuzhi.com/jobs/1189021.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 大理白族自治州 | 2026-12-02 | — |
 | **泰康** | **[之家-鹭园康复医院-营销支持【2027】(J91058)](https://jinliqiuzhi.com/jobs/1187485.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 厦门 | 2026-12-02 | — |
@@ -110,13 +111,27 @@
 | **新点软件** | **[长春营销顾问（2027届）(J11766)](https://jinliqiuzhi.com/jobs/1176326.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 长春 | 2026-11-27 | — |
 | ↳ | **[呼和浩特营销顾问（2027届）(J11765)](https://jinliqiuzhi.com/jobs/1176327.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 呼和浩特 | 2026-11-27 | — |
 | **齐物科技** | **[营销类（小语种方向）](https://jinliqiuzhi.com/jobs/1176411.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 武汉 | 2026-11-26 | — |
-| **珠海万达商业管理集团** | **[市场岗-广州城市公司-领将生-27届](https://jinliqiuzhi.com/jobs/1172767.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 广州 | 2026-11-26 | — |
-| **中信重工机械** | **[营销管理](https://jinliqiuzhi.com/jobs/1170467.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 洛阳 | 2026-11-25 | — |
-| **移远通信** | **[27届校招-活动策划助理（农业）](https://jinliqiuzhi.com/jobs/1172878.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | — | 2026-11-25 | — |
-| **国投人力山西分公司** | **[活动执行 （见习岗位）](https://jinliqiuzhi.com/jobs/1172252.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 太原 | 2026-11-25 | — |
-| **中青博联整合营销顾问** | **[【2027】项目助理—海口](https://jinliqiuzhi.com/jobs/1172900.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 海口 | 2026-11-25 | — |
-| **国金大厦发展** | **[商务专员](https://jinliqiuzhi.com/jobs/1171735.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | — | 2026-11-25 | — |
-| **《经济参考报》社** | **[市场营销](https://jinliqiuzhi.com/jobs/1171729.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | — | 2026-11-25 | — |
+
+## 推广/投放
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **半亩花田** | **[市场管培生——27届校招补录+28届实习转正(J10870)](https://jinliqiuzhi.com/jobs/1225071.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 广州 | 2026-12-24 | — |
+| **白贝壳** | **[2027校招-媒介推广管培生（耐消）](https://jinliqiuzhi.com/jobs/1224224.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 杭州 | 2026-12-24 | — |
+| **华厦眼科** | **[眼健康科普专员](https://jinliqiuzhi.com/jobs/1219212.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 漳州 | 2026-12-21 | — |
+| **国轩高科** | **[市场推广专业师(J16845)](https://jinliqiuzhi.com/jobs/1218783.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 上海 | 2026-12-21 | — |
+| **广州虹科电子科技** | **[数字营销专员(J10098)](https://jinliqiuzhi.com/jobs/1202845.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 上海、苏州、广州 | 2026-12-11 | — |
+| **中国旅游集团** | **[媒体专员](https://jinliqiuzhi.com/jobs/1192704.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 吉林 | 2026-12-04 | — |
+| **好未来集团** | **[市场专员](https://jinliqiuzhi.com/jobs/1189754.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | — | 2026-12-03 | — |
+| **声网** | **[2027-校招-开发者运营](https://jinliqiuzhi.com/jobs/1184602.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 北京、上海 | 2026-12-02 | — |
+| **零跑汽车** | **[校招-内容营销专员(J18570)](https://jinliqiuzhi.com/jobs/1190245.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 杭州 | 2026-12-02 | — |
+| **好未来集团** | **[市场专员](https://jinliqiuzhi.com/jobs/1189700.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 南昌 | 2026-12-01 | — |
+| **深演智能** | **[运营管培生（项目执行方向）](https://jinliqiuzhi.com/jobs/1183747.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 南通 | 2026-12-01 | — |
+| ↳ | **[运营管培生（GEO优化方向）](https://jinliqiuzhi.com/jobs/1183749.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 南通 | 2026-12-01 | — |
+| **好未来集团** | **[【中山分校】市场专员](https://jinliqiuzhi.com/jobs/1180790.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 中山 | 2026-11-30 | — |
+| **深演智能** | **[运营管培生（广告优化方向）](https://jinliqiuzhi.com/jobs/1179318.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 南通 | 2026-11-28 | — |
+| **礼意久久** | **[内容营销](https://jinliqiuzhi.com/jobs/1176405.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 深圳 | 2026-11-26 | — |
+| **多比特信息** | **[海外投放优化师-校招](https://jinliqiuzhi.com/jobs/1175968.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 武汉 | 2026-11-26 | — |
 
 ## 公关
 
@@ -138,27 +153,6 @@
 | ↳ | **[宣传文化岗](https://jinliqiuzhi.com/jobs/1194714.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%85%AC%E5%85%B3)** | — | 2026-12-05 | — |
 | **阳光保险** | **[寿险云南分公司后援品宣方向 ｜ 2027雏鹰管培生(J22572)](https://jinliqiuzhi.com/jobs/1183978.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%85%AC%E5%85%B3)** | — | 2026-12-02 | — |
 | **河南省视博电子** | **[公共关系管培生](https://jinliqiuzhi.com/jobs/1188713.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%85%AC%E5%85%B3)** | 郑州 | 2026-12-01 | — |
-
-## 推广/投放
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **华厦眼科** | **[眼健康科普专员](https://jinliqiuzhi.com/jobs/1219212.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 漳州 | 2026-12-21 | — |
-| **国轩高科** | **[市场推广专业师(J16845)](https://jinliqiuzhi.com/jobs/1218783.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 上海 | 2026-12-21 | — |
-| **广州虹科电子科技** | **[数字营销专员(J10098)](https://jinliqiuzhi.com/jobs/1202845.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 上海、苏州、广州 | 2026-12-11 | — |
-| **中国旅游集团** | **[媒体专员](https://jinliqiuzhi.com/jobs/1192704.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 吉林 | 2026-12-04 | — |
-| **好未来集团** | **[市场专员](https://jinliqiuzhi.com/jobs/1189754.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | — | 2026-12-03 | — |
-| **声网** | **[2027-校招-开发者运营](https://jinliqiuzhi.com/jobs/1184602.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 北京、上海 | 2026-12-02 | — |
-| **零跑汽车** | **[校招-内容营销专员(J18570)](https://jinliqiuzhi.com/jobs/1190245.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 杭州 | 2026-12-02 | — |
-| **好未来集团** | **[市场专员](https://jinliqiuzhi.com/jobs/1189700.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 南昌 | 2026-12-01 | — |
-| **深演智能** | **[运营管培生（项目执行方向）](https://jinliqiuzhi.com/jobs/1183747.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 南通 | 2026-12-01 | — |
-| ↳ | **[运营管培生（GEO优化方向）](https://jinliqiuzhi.com/jobs/1183749.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 南通 | 2026-12-01 | — |
-| **好未来集团** | **[【中山分校】市场专员](https://jinliqiuzhi.com/jobs/1180790.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 中山 | 2026-11-30 | — |
-| **深演智能** | **[运营管培生（广告优化方向）](https://jinliqiuzhi.com/jobs/1179318.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 南通 | 2026-11-28 | — |
-| **中国旅游集团** | **[市场推广岗](https://jinliqiuzhi.com/jobs/1173891.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 崇左 | 2026-11-27 | — |
-| **礼意久久** | **[内容营销](https://jinliqiuzhi.com/jobs/1176405.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 深圳 | 2026-11-26 | — |
-| **多比特信息** | **[海外投放优化师-校招](https://jinliqiuzhi.com/jobs/1175968.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 武汉 | 2026-11-26 | — |
-| **吉客印** | **[红人开发（Veimia品牌-2027）](https://jinliqiuzhi.com/jobs/1173064.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 郑州 | 2026-11-25 | — |
 
 ## 政府事务
 
@@ -183,15 +177,6 @@
 | **中国铁建电气化局集团** | **[2027市场营销岗-京燕饭店](https://jinliqiuzhi.com/jobs/1191685.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E8%B0%83%E7%A0%94%E5%88%86%E6%9E%90)** | 北京 | 2026-12-04 | — |
 | **抖音集团** | **[战略分析师 - 商业化](https://jinliqiuzhi.com/jobs/1184703.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E8%B0%83%E7%A0%94%E5%88%86%E6%9E%90)** | 上海、北京 | 2026-12-01 | — |
 | **天音控股** | **[新业务管培生](https://jinliqiuzhi.com/jobs/1177773.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E8%B0%83%E7%A0%94%E5%88%86%E6%9E%90)** | 北京 | 2026-11-27 | — |
-| **速腾聚创** | **[海外市场运营（校招）](https://jinliqiuzhi.com/jobs/1172935.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E8%B0%83%E7%A0%94%E5%88%86%E6%9E%90)** | 深圳 | 2026-11-25 | — |
-| ↳ | **[海外市场运营（校招）](https://jinliqiuzhi.com/jobs/1172926.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E8%B0%83%E7%A0%94%E5%88%86%E6%9E%90)** | 深圳 | 2026-11-25 | — |
-| **上汽集团** | **[国内营销方向-数字营销](https://jinliqiuzhi.com/jobs/1171368.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E8%B0%83%E7%A0%94%E5%88%86%E6%9E%90)** | — | 2026-11-25 | — |
-
-## 广告
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **点点互动** | **[游戏广告创意策划（休闲项目）(J13755)](https://jinliqiuzhi.com/jobs/1173252.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E5%B9%BF%E5%91%8A)** | 北京 | 2026-11-25 | — |
 
 ## 其他
 
