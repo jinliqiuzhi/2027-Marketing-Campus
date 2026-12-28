@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的市场营销方向的校招岗位（含市场营销、品牌公关、推广投放与市场调研等岗位），兼顾 2026 届春招补录与 2027 届校招，共 **107** 个，每天自动更新。
 
-最近更新：**2026-12-27**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-28**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -137,7 +137,7 @@
 | **广州虹科电子科技** | **[数字营销专员(J10098)](https://jinliqiuzhi.com/jobs/1202845.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 上海、苏州、广州 | 2026-12-11 | — |
 | **中国旅游集团** | **[媒体专员](https://jinliqiuzhi.com/jobs/1192704.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 吉林 | 2026-12-04 | — |
 | **好未来集团** | **[市场专员](https://jinliqiuzhi.com/jobs/1189754.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | — | 2026-12-03 | — |
-| **声网** | **[2027-校招-开发者运营](https://jinliqiuzhi.com/jobs/1184602.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 北京、上海 | 2026-12-02 | — |
+| **声网** | **[2027-校招-开发者运营](https://jinliqiuzhi.com/jobs/1184602.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 上海 | 2026-12-02 | — |
 | **零跑汽车** | **[校招-内容营销专员(J18570)](https://jinliqiuzhi.com/jobs/1190245.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 杭州 | 2026-12-02 | — |
 | **好未来集团** | **[市场专员](https://jinliqiuzhi.com/jobs/1189700.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 南昌 | 2026-12-01 | — |
 | **深演智能** | **[运营管培生（项目执行方向）](https://jinliqiuzhi.com/jobs/1183747.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_campus&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE)** | 南通 | 2026-12-01 | — |
